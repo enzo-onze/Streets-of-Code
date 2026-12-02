@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Streets of Code — Beat 'em Up 2D (GameDev Web)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header class="game-header">
+      <h1>STREETS OF CODE</h1>
+      <div class="header-actions">
+        <button id="btnSom" class="btn-tool" title="Ativar/Silenciar Áudio (Tecla M)">
+          Som: ON
+        </button>
+        <button id="btnReiniciar" class="btn-tool btn-accent" title="Reiniciar Partida (Tecla R)">
+          Reiniciar (R)
+        </button>
+      </div>
+    </header>
+
+    <div class="canvas-wrapper">
+      <canvas id="canvas_jogo" width="800" height="450"></canvas>
+    </div>
+
+    <footer class="controls-bar">
+      <div class="control-group">
+        <kbd>Setas</kbd> ou <kbd>W A S D</kbd> <span>Mover</span>
+      </div>
+      <div class="control-group">
+        <kbd>Z</kbd> / <kbd>J</kbd> / <kbd>Espaço</kbd> <span>Atacar (Combo 3x)</span>
+      </div>
+      <div class="control-group">
+        <kbd>X</kbd> / <kbd>K</kbd> <span>Pular</span>
+      </div>
+      <div class="control-group">
+        <kbd>C</kbd> / <kbd>L</kbd> <span>Especial</span>
+      </div>
+      <div class="control-group">
+        <kbd>P</kbd> <span>Pausar</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts modulares carregados na ordem de dependência (padrão GameDev Web) -->
+  <script src="js/audio.js"></script>
+  <script src="js/teclado.js"></script>
+  <script src="js/colisor.js"></script>
+  <script src="js/spritesheet.js"></script>
+  <script src="js/fundo.js"></script>
+  <script src="js/item.js"></script>
+  <script src="js/heroi.js"></script>
+  <script src="js/inimigo.js"></script>
+  <script src="js/painel.js"></script>
+  <script src="js/animacao.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
