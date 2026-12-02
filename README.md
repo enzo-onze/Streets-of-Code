@@ -1,6 +1,8 @@
-# Streets of Code — Beat 'em Up 2D (Com Spritesheet Integrado)
+# Streets of Code — Beat 'em Up 2D
 
-Projeto completo em **HTML5 Canvas, CSS3 e JavaScript** com o spritesheet em pixel art já recortado, com fundo transparente e integrado em `img/spritesheet.png`.
+Projeto completo em **HTML5 Canvas, CSS3 e JavaScript** 
+
+Desenvolvido para o projeto de extensão **Gamedev Web**
 
 ## Estrutura de Pastas
 
@@ -27,9 +29,3 @@ streets-of-code/
     ├── animacao.js                 # Game Loop (requestAnimationFrame) e Y-Sorting
     └── main.js                     # Inicialização e integração dos módulos
 ```
-
-## Como Abrir no Visual Studio Code
-
-1. Extraia o arquivo `streets-of-code-v2.zip`.
-2. No **VS Code**, clique em **Arquivo > Abrir Pasta...** e selecione a pasta `streets-of-code`.
-3. Abra `index.html` com a extensão **Live Server** (ou dê duplo clique no `index.html`).
